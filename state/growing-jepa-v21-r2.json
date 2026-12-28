@@ -1,0 +1,627 @@
+{
+  "schema": "taskboard-github-sync/project/v1",
+  "slug": "growing-jepa-v21-r2",
+  "title": "Growing JEPA V21-R2（Prime 多智能体研发）",
+  "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。",
+  "dagu_healthy": true,
+  "run": {
+    "id": "035MULdhjglThOOSY0V8BJ",
+    "status_label": "running",
+    "started_at": "2026-12-28T19:06:28.822+08:00",
+    "finished_at": null,
+    "duration_sec": null
+  },
+  "counts": {
+    "not_started": 1,
+    "running": 1,
+    "pending_acceptance": 0,
+    "verified": 10,
+    "waiting_human": 0,
+    "blocked": 13,
+    "failed": 1
+  },
+  "node_count": 26,
+  "phase_count": 15,
+  "phases": [
+    {
+      "id": "p_w0",
+      "title": "W0 · 项目建档、只读盘点、H1 复核包（C0 + A1 + A3 + A11）"
+    },
+    {
+      "id": "p_w1",
+      "title": "W1 · X01 真实基座（A1；A11 独立审计）"
+    },
+    {
+      "id": "p_w2",
+      "title": "W2 · X02 空模块接入（A2；A11 后续审计）"
+    },
+    {
+      "id": "p_w3",
+      "title": "W3 · X03 因果性与缓存（A2 + A3；A11）"
+    },
+    {
+      "id": "p_w4",
+      "title": "W4 · X04 梯度与更新（A3；A11）"
+    },
+    {
+      "id": "p_w5",
+      "title": "W5 · X05 断点恢复与无损拆除（A3 + A2；A11 → H2）"
+    },
+    {
+      "id": "p_w6",
+      "title": "W6 · X06 可靠数据与评分（A4 + A5；A11 → H3）+ 数据支线 D1/D2/D3/A5/A10/残留清理"
+    },
+    {
+      "id": "p_w7",
+      "title": "W7 · X07 自动找缺口（A6 + A4；A5 独立判定）"
+    },
+    {
+      "id": "p_w8",
+      "title": "W8 · X08 两步知识提取与传递（A6 + A5）"
+    },
+    {
+      "id": "p_w9",
+      "title": "W9 · X09 针对性课程（A4 + A7 + A3）"
+    },
+    {
+      "id": "p_w10",
+      "title": "W10 · X10 核心 JEPA 预测实验（A7 + A2 + A3；A5 评测；A11 审计）"
+    },
+    {
+      "id": "p_w11",
+      "title": "W11 · X11 写回因果性（A6 + A7；A5/A11）"
+    },
+    {
+      "id": "p_w12",
+      "title": "W12 · X12 表征健康、继续学习、V0.1 汇总（A7 + A3 + A11）"
+    },
+    {
+      "id": "p_v02",
+      "title": "V0.2 · X13–X46 模块级分工（仅阶段 + 人工门，未展开）"
+    },
+    {
+      "id": "p_v03",
+      "title": "V0.3–V1.0 · 横向精修与稳定版本（仅阶段 + 人工门，未展开）"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "w0_build",
+      "short_title": "W0 建档/盘点/H1 复核包（state.json 核对，已完成）",
+      "title": "W0 建档/盘点/H1 复核包（state.json 核对，已完成）",
+      "kind": "exec",
+      "phase": "p_w0",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.939+08:00",
+      "finished_at": "2026-12-28T19:06:29.824+08:00",
+      "duration_sec": 0.89,
+      "verify_rc": 0,
+      "pid": 2481679,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:29.668+08:00"
+    },
+    {
+      "id": "h1_gate",
+      "short_title": "H1 人工门：SEEK 已真实签核（reviews/H1.json…",
+      "title": "H1 人工门：SEEK 已真实签核（reviews/H1.json decision=approved）",
+      "kind": "exec",
+      "phase": "p_w0",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.927+08:00",
+      "finished_at": "2026-12-28T19:06:29.843+08:00",
+      "duration_sec": 0.92,
+      "verify_rc": 0,
+      "pid": 2481693,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:29.756+08:00"
+    },
+    {
+      "id": "x01",
+      "short_title": "X01 真实基座（A1 执行；A11 独立审计，已完成）",
+      "title": "X01 真实基座（A1 执行；A11 独立审计，已完成）",
+      "kind": "exec",
+      "phase": "p_w1",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.943+08:00",
+      "finished_at": "2026-12-28T19:06:29.912+08:00",
+      "duration_sec": 0.97,
+      "verify_rc": 0,
+      "pid": 2481711,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:29.860+08:00"
+    },
+    {
+      "id": "x02",
+      "short_title": "X02 空模块接入（A2；A11 后续审计）— 只读监视中",
+      "title": "X02 空模块接入（A2；A11 后续审计）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w2",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.943+08:00",
+      "finished_at": "2026-12-28T19:11:29.834+08:00",
+      "duration_sec": 300.89,
+      "verify_rc": 0,
+      "pid": 2481728,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:11:29.789+08:00"
+    },
+    {
+      "id": "x03",
+      "short_title": "X03 因果性与缓存（A2 + A3；A11）— 只读监视中",
+      "title": "X03 因果性与缓存（A2 + A3；A11）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w3",
+      "deps": [
+        "x02"
+      ],
+      "state": "failed",
+      "state_label": "执行失败",
+      "color": "#dc2626",
+      "started_at": "2026-12-28T19:11:29.836+08:00",
+      "finished_at": "2026-12-28T19:19:30.044+08:00",
+      "duration_sec": 480.21,
+      "verify_rc": null,
+      "pid": 2487058,
+      "pid_alive": false,
+      "current_step": "失败",
+      "updated_at": "2026-12-28T19:19:30.006+08:00"
+    },
+    {
+      "id": "x04",
+      "short_title": "X04 梯度与更新（A3；A11）— 只读监视中",
+      "title": "X04 梯度与更新（A3；A11）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w4",
+      "deps": [
+        "x03"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x05",
+      "short_title": "X05 断点恢复与无损拆除（A3 + A2；A11 → H2）— …",
+      "title": "X05 断点恢复与无损拆除（A3 + A2；A11 → H2）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w5",
+      "deps": [
+        "x04"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "a11_x02_x05",
+      "short_title": "A11 独立复核 X02–X05（等 C0 派 A11 落盘 W2…",
+      "title": "A11 独立复核 X02–X05（等 C0 派 A11 落盘 W2W5_A11_REVIEW_01.json）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w5",
+      "deps": [
+        "x05"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "h2_gate",
+      "short_title": "H2 人工门：批准后才可正式训练（仅 SEEK 可批）",
+      "title": "H2 人工门：批准后才可正式训练（仅 SEEK 可批）",
+      "kind": "exec",
+      "phase": "p_w5",
+      "deps": [
+        "a11_x02_x05"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "w6_d1",
+      "short_title": "W6-D1 算子基础知识与约束数据（A4；等 r2 落盘）— 只读…",
+      "title": "W6-D1 算子基础知识与约束数据（A4；等 r2 落盘）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.958+08:00",
+      "finished_at": "2026-12-28T19:06:29.956+08:00",
+      "duration_sec": 1.0,
+      "verify_rc": 0,
+      "pid": 2481751,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:29.908+08:00"
+    },
+    {
+      "id": "w6_d2",
+      "short_title": "W6-D2 算子历史优化数据提取（A4；等 rev03 落盘）— …",
+      "title": "W6-D2 算子历史优化数据提取（A4；等 rev03 落盘）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.958+08:00",
+      "finished_at": "2026-12-28T19:09:29.986+08:00",
+      "duration_sec": 181.03,
+      "verify_rc": 0,
+      "pid": 2481765,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:09:29.939+08:00"
+    },
+    {
+      "id": "w6_d3",
+      "short_title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计（A4；r3）— …",
+      "title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计（A4；r3）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.971+08:00",
+      "finished_at": "2026-12-28T19:06:30.063+08:00",
+      "duration_sec": 1.09,
+      "verify_rc": 0,
+      "pid": 2481773,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:29.971+08:00"
+    },
+    {
+      "id": "w6_a5",
+      "short_title": "W6-A5 评测与盲测方案（A5；等 r2 落盘）— 只读监视中",
+      "title": "W6-A5 评测与盲测方案（A5；等 r2 落盘）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.986+08:00",
+      "finished_at": "2026-12-28T19:07:29.902+08:00",
+      "duration_sec": 60.92,
+      "verify_rc": 0,
+      "pid": 2481723,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:07:29.797+08:00"
+    },
+    {
+      "id": "w6_a10",
+      "short_title": "W6-A10 最小实验（A10；等 W6-A10_02.json …",
+      "title": "W6-A10 最小实验（A10；等 W6-A10_02.json 出现）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.986+08:00",
+      "finished_at": "2026-12-28T19:22:30.062+08:00",
+      "duration_sec": 961.08,
+      "verify_rc": 0,
+      "pid": 2481788,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:22:30.010+08:00"
+    },
+    {
+      "id": "w6_residue",
+      "short_title": "W6 残留清理（等 W6_RESIDUE_CLEANUP_01.j…",
+      "title": "W6 残留清理（等 W6_RESIDUE_CLEANUP_01.json 出现）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [],
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T19:06:28.989+08:00",
+      "finished_at": "2026-12-28T19:06:30.136+08:00",
+      "duration_sec": 1.15,
+      "verify_rc": 0,
+      "pid": 2481801,
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T19:06:30.065+08:00"
+    },
+    {
+      "id": "a11_w6",
+      "short_title": "A11 重新审计 W6（等 W6-A11_REVIEW_02.js…",
+      "title": "A11 重新审计 W6（等 W6-A11_REVIEW_02.json 与 reports/H3_OPERATOR_REVIEW_v2.md 出现）— 只读监视中",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [
+        "w6_d1",
+        "w6_d2",
+        "w6_d3",
+        "w6_a5",
+        "w6_a10"
+      ],
+      "state": "running",
+      "state_label": "执行中",
+      "color": "#2563eb",
+      "started_at": "2026-12-28T19:22:30.064+08:00",
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": 2497443,
+      "pid_alive": true,
+      "current_step": "只读监视 W6_A11_REVIEW_02_and_H3_v2",
+      "updated_at": "2026-12-28T20:01:30.274+08:00"
+    },
+    {
+      "id": "h3_gate",
+      "short_title": "H3 人工门：批准后才可放行正式数据（仅 SEEK 可批）",
+      "title": "H3 人工门：批准后才可放行正式数据（仅 SEEK 可批）",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [
+        "a11_w6"
+      ],
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x06",
+      "short_title": "X06 可靠数据与评分（A4 + A5；等 C0 派单，依赖 H2…",
+      "title": "X06 可靠数据与评分（A4 + A5；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w6",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x07",
+      "short_title": "X07 自动找缺口（A6 + A4；A5 独立判定；等 C0 派单…",
+      "title": "X07 自动找缺口（A6 + A4；A5 独立判定；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w7",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x08",
+      "short_title": "X08 两步知识提取与传递（A6 + A5；等 C0 派单，依赖 …",
+      "title": "X08 两步知识提取与传递（A6 + A5；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w8",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x09",
+      "short_title": "X09 针对性课程（A4 + A7 + A3；等 C0 派单，依赖…",
+      "title": "X09 针对性课程（A4 + A7 + A3；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w9",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x10",
+      "short_title": "X10 核心 JEPA 预测实验（A7 + A2 + A3；A5 …",
+      "title": "X10 核心 JEPA 预测实验（A7 + A2 + A3；A5 评测；A11 审计；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w10",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x11",
+      "short_title": "X11 写回因果性（A6 + A7；A5/A11；等 C0 派单，…",
+      "title": "X11 写回因果性（A6 + A7；A5/A11；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w11",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x12",
+      "short_title": "X12 表征健康、继续学习、V0.1 汇总（A7 + A3 + A…",
+      "title": "X12 表征健康、继续学习、V0.1 汇总（A7 + A3 + A11；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "kind": "exec",
+      "phase": "p_w12",
+      "deps": [
+        "h2_gate",
+        "h3_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "v02_gate",
+      "short_title": "用户确认 V0.2 范围与预算（人工门；X13–X46 未展开）",
+      "title": "用户确认 V0.2 范围与预算（人工门；X13–X46 未展开）",
+      "kind": "exec",
+      "phase": "p_v02",
+      "deps": [
+        "x12"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "v03_gate",
+      "short_title": "用户确认 V0.3 精修对象（人工门；V0.3–V1.0 未展开）",
+      "title": "用户确认 V0.3 精修对象（人工门；V0.3–V1.0 未展开）",
+      "kind": "exec",
+      "phase": "p_v03",
+      "deps": [
+        "v02_gate"
+      ],
+      "state": "blocked",
+      "state_label": "前置任务阻塞",
+      "color": "#f97316",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    }
+  ],
+  "updated_at": "2026-12-28T20:01:30.274+08:00"
+}
