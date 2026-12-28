@@ -226,8 +226,8 @@
     },
     {
       "id": "a11_x02_x05",
-      "short_title": "A11 独立复核 X02–X05（全量复核进行中；X03 修复版 …",
-      "title": "A11 独立复核 X02–X05（全量复核进行中；X03 修复版 phase2 已 PASS）",
+      "short_title": "A11 独立复核 X02–X05（全量复核已落盘 PASS；H2 …",
+      "title": "A11 独立复核 X02–X05（全量复核已落盘 PASS；H2 待 SEEK 审签）",
       "kind": "exec",
       "phase": "p_w5",
       "deps": [
@@ -247,8 +247,8 @@
     },
     {
       "id": "h2_gate",
-      "short_title": "H2 人工门：证据包已就绪 PENDING，等 A11 全量复核后…",
-      "title": "H2 人工门：证据包已就绪 PENDING，等 A11 全量复核后由 SEEK 审批（H3 未签）",
+      "short_title": "H2 人工门：A11 全量复核 PASS，证据包就绪等 SEEK …",
+      "title": "H2 人工门：A11 全量复核 PASS，证据包就绪等 SEEK 审批（H3 未签）",
       "kind": "exec",
       "phase": "p_w5",
       "deps": [
