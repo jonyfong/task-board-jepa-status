@@ -1,6 +1,6 @@
 {
   "schema": "taskboard-github-sync/index/v1",
-  "generated_at": "2026-12-28T23:12:26+08:00",
+  "generated_at": "2026-12-28T23:16:30+08:00",
   "source": "task-board readonly metadata (sanitized)",
   "projects": [
     {
@@ -8,35 +8,35 @@
       "title": "Growing JEPA V21-R2（Prime 多智能体研发）",
       "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。",
       "run": {
-        "id": "035MULdhjglThOOSY0V8BJ",
+        "id": "035MaTjiVxOlhdel1cfy7r",
         "status_label": "running",
-        "started_at": "2026-12-28T19:06:28.822+08:00",
+        "started_at": "2026-12-28T23:16:16.799+08:00",
         "finished_at": null,
         "duration_sec": null
       },
       "counts": {
-        "not_started": 1,
-        "running": 1,
+        "not_started": 11,
+        "running": 2,
         "pending_acceptance": 0,
-        "verified": 10,
+        "verified": 13,
         "waiting_human": 0,
-        "blocked": 13,
-        "failed": 1
+        "blocked": 0,
+        "failed": 0
       },
       "node_count": 26,
       "phase_count": 15,
-      "updated_at": "2026-12-28T23:11:31.441+08:00",
+      "updated_at": "2026-12-28T23:16:18.315+08:00",
       "snapshot_file": "state/growing-jepa-v21-r2.json",
-      "snapshot_hash": "7bd571ac6374a2315cd7f094f2f8b960a66838a6c4827b3b0dff63383aa3d56c"
+      "snapshot_hash": "f43156dfb507ee2c16251d6f28d944a7b3b32672b2a208db10da9579d7169671"
     }
   ],
   "totals": {
-    "not_started": 1,
-    "running": 1,
+    "not_started": 11,
+    "running": 2,
     "pending_acceptance": 0,
-    "verified": 10,
+    "verified": 13,
     "waiting_human": 0,
-    "blocked": 13,
-    "failed": 1
+    "blocked": 0,
+    "failed": 0
   }
 }
