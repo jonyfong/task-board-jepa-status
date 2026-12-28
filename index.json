@@ -1,6 +1,6 @@
 {
   "schema": "taskboard-github-sync/index/v1",
-  "generated_at": "2026-12-28T23:33:52+08:00",
+  "generated_at": "2026-12-28T23:34:56+08:00",
   "source": "task-board readonly metadata (sanitized)",
   "projects": [
     {
@@ -9,33 +9,33 @@
       "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。",
       "run": {
         "id": "035MafZDE1zPCBGPGkHN5A",
-        "status_label": "running",
+        "status_label": "waiting",
         "started_at": "2026-12-28T23:24:03.317+08:00",
-        "finished_at": null,
-        "duration_sec": null
+        "finished_at": "2026-12-28T23:34:04.838+08:00",
+        "duration_sec": 601.52
       },
       "counts": {
-        "not_started": 10,
-        "running": 1,
+        "not_started": 9,
+        "running": 0,
         "pending_acceptance": 0,
-        "verified": 15,
-        "waiting_human": 0,
+        "verified": 16,
+        "waiting_human": 1,
         "blocked": 0,
         "failed": 0
       },
       "node_count": 26,
       "phase_count": 15,
-      "updated_at": "2026-12-28T23:33:04.207+08:00",
+      "updated_at": "2026-12-28T23:34:04.699+08:00",
       "snapshot_file": "state/growing-jepa-v21-r2.json",
-      "snapshot_hash": "1cc3c22c2c0182684b9be14a719f32cb88d4cb4d67adeeaa4660672d60306dcc"
+      "snapshot_hash": "5648a031900dc4b4829d9a306c44638dcf1f5d9734e1c5aa84b4f8514ced8db1"
     }
   ],
   "totals": {
-    "not_started": 10,
-    "running": 1,
+    "not_started": 9,
+    "running": 0,
     "pending_acceptance": 0,
-    "verified": 15,
-    "waiting_human": 0,
+    "verified": 16,
+    "waiting_human": 1,
     "blocked": 0,
     "failed": 0
   }
