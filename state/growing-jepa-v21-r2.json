@@ -5,20 +5,20 @@
   "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。 读法：看板绿色节点含筹备、签核与只读监控，不等同于科研实验通过；各节点分别标注工程与科研状态。",
   "dagu_healthy": true,
   "run": {
-    "id": "035Mm1QScqEYHMV8vY8tif",
-    "status_label": "aborted",
-    "started_at": "2026-12-29T07:06:39.059+08:00",
-    "finished_at": "2026-12-29T07:45:29.298+08:00",
-    "duration_sec": 2330.24
+    "id": "035Mmzr2zrDzKUkzhkk0CL",
+    "status_label": "waiting",
+    "started_at": "2026-12-29T07:46:21.991+08:00",
+    "finished_at": "2026-12-29T07:46:23.899+08:00",
+    "duration_sec": 1.91
   },
   "counts": {
-    "not_started": 1,
+    "not_started": 9,
     "running": 0,
     "pending_acceptance": 0,
-    "verified": 16,
-    "waiting_human": 0,
-    "blocked": 9,
-    "failed": 1
+    "verified": 17,
+    "waiting_human": 1,
+    "blocked": 0,
+    "failed": 0
   },
   "node_count": 27,
   "phase_count": 15,
@@ -95,14 +95,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.125+08:00",
-      "finished_at": "2026-12-29T07:06:39.663+08:00",
-      "duration_sec": 0.54,
+      "started_at": "2026-12-29T07:46:22.050+08:00",
+      "finished_at": "2026-12-29T07:46:22.483+08:00",
+      "duration_sec": 0.43,
       "verify_rc": 0,
-      "pid": 3069536,
+      "pid": 3103149,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.568+08:00"
+      "updated_at": "2026-12-29T07:46:22.430+08:00"
     },
     {
       "id": "h1_gate",
@@ -114,14 +114,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.125+08:00",
-      "finished_at": "2026-12-29T07:06:39.610+08:00",
-      "duration_sec": 0.48,
+      "started_at": "2026-12-29T07:46:22.050+08:00",
+      "finished_at": "2026-12-29T07:46:22.518+08:00",
+      "duration_sec": 0.47,
       "verify_rc": 0,
-      "pid": 3069527,
+      "pid": 3103163,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.517+08:00"
+      "updated_at": "2026-12-29T07:46:22.437+08:00"
     },
     {
       "id": "x01",
@@ -133,14 +133,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.129+08:00",
-      "finished_at": "2026-12-29T07:06:39.573+08:00",
-      "duration_sec": 0.44,
+      "started_at": "2026-12-29T07:46:22.055+08:00",
+      "finished_at": "2026-12-29T07:46:22.575+08:00",
+      "duration_sec": 0.52,
       "verify_rc": 0,
-      "pid": 3069514,
+      "pid": 3103193,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.498+08:00"
+      "updated_at": "2026-12-29T07:46:22.499+08:00"
     },
     {
       "id": "x02",
@@ -152,14 +152,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.129+08:00",
-      "finished_at": "2026-12-29T07:06:39.688+08:00",
-      "duration_sec": 0.56,
+      "started_at": "2026-12-29T07:46:22.055+08:00",
+      "finished_at": "2026-12-29T07:46:22.606+08:00",
+      "duration_sec": 0.55,
       "verify_rc": 0,
-      "pid": 3069567,
+      "pid": 3103211,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.591+08:00"
+      "updated_at": "2026-12-29T07:46:22.506+08:00"
     },
     {
       "id": "x03",
@@ -173,14 +173,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.690+08:00",
-      "finished_at": "2026-12-29T07:06:40.071+08:00",
+      "started_at": "2026-12-29T07:46:22.608+08:00",
+      "finished_at": "2026-12-29T07:46:22.985+08:00",
       "duration_sec": 0.38,
       "verify_rc": 0,
-      "pid": 3069714,
+      "pid": 3103376,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.999+08:00"
+      "updated_at": "2026-12-29T07:46:22.935+08:00"
     },
     {
       "id": "x04",
@@ -194,14 +194,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:40.073+08:00",
-      "finished_at": "2026-12-29T07:06:40.311+08:00",
+      "started_at": "2026-12-29T07:46:22.987+08:00",
+      "finished_at": "2026-12-29T07:46:23.224+08:00",
       "duration_sec": 0.24,
       "verify_rc": 0,
-      "pid": 3069756,
+      "pid": 3103408,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:40.288+08:00"
+      "updated_at": "2026-12-29T07:46:23.208+08:00"
     },
     {
       "id": "x05",
@@ -215,14 +215,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:40.313+08:00",
-      "finished_at": "2026-12-29T07:06:40.569+08:00",
-      "duration_sec": 0.26,
+      "started_at": "2026-12-29T07:46:23.226+08:00",
+      "finished_at": "2026-12-29T07:46:23.450+08:00",
+      "duration_sec": 0.22,
       "verify_rc": 0,
-      "pid": 3069773,
+      "pid": 3103425,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:40.532+08:00"
+      "updated_at": "2026-12-29T07:46:23.433+08:00"
     },
     {
       "id": "a11_x02_x05",
@@ -236,14 +236,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:40.571+08:00",
-      "finished_at": "2026-12-29T07:06:40.817+08:00",
-      "duration_sec": 0.25,
+      "started_at": "2026-12-29T07:46:23.452+08:00",
+      "finished_at": "2026-12-29T07:46:23.676+08:00",
+      "duration_sec": 0.22,
       "verify_rc": 0,
-      "pid": 3069790,
+      "pid": 3103442,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:40.797+08:00"
+      "updated_at": "2026-12-29T07:46:23.660+08:00"
     },
     {
       "id": "h2_gate",
@@ -257,14 +257,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:40.819+08:00",
-      "finished_at": "2026-12-29T07:06:41.053+08:00",
-      "duration_sec": 0.23,
+      "started_at": "2026-12-29T07:46:23.678+08:00",
+      "finished_at": "2026-12-29T07:46:23.895+08:00",
+      "duration_sec": 0.22,
       "verify_rc": 0,
-      "pid": 3069811,
+      "pid": 3103459,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:41.038+08:00"
+      "updated_at": "2026-12-29T07:46:23.881+08:00"
     },
     {
       "id": "x06_prep",
@@ -273,17 +273,17 @@
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
-      "state": "not_started",
-      "state_label": "未开始",
-      "color": "#8b93a1",
-      "started_at": null,
-      "finished_at": null,
-      "duration_sec": null,
-      "verify_rc": null,
-      "pid": null,
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-29T07:46:22.050+08:00",
+      "finished_at": "2026-12-29T07:46:22.548+08:00",
+      "duration_sec": 0.5,
+      "verify_rc": 0,
+      "pid": 3103161,
       "pid_alive": false,
-      "current_step": "",
-      "updated_at": null
+      "current_step": "完成",
+      "updated_at": "2026-12-29T07:46:22.452+08:00"
     },
     {
       "id": "w6_d1",
@@ -295,14 +295,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.133+08:00",
-      "finished_at": "2026-12-29T07:06:39.790+08:00",
-      "duration_sec": 0.66,
+      "started_at": "2026-12-29T07:46:22.061+08:00",
+      "finished_at": "2026-12-29T07:46:22.630+08:00",
+      "duration_sec": 0.57,
       "verify_rc": 0,
-      "pid": 3069627,
+      "pid": 3103232,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.701+08:00"
+      "updated_at": "2026-12-29T07:46:22.541+08:00"
     },
     {
       "id": "w6_d2",
@@ -314,14 +314,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.133+08:00",
-      "finished_at": "2026-12-29T07:06:39.638+08:00",
-      "duration_sec": 0.51,
+      "started_at": "2026-12-29T07:46:22.061+08:00",
+      "finished_at": "2026-12-29T07:46:22.657+08:00",
+      "duration_sec": 0.6,
       "verify_rc": 0,
-      "pid": 3069554,
+      "pid": 3103241,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.562+08:00"
+      "updated_at": "2026-12-29T07:46:22.564+08:00"
     },
     {
       "id": "w6_d3",
@@ -333,14 +333,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.137+08:00",
-      "finished_at": "2026-12-29T07:06:39.731+08:00",
-      "duration_sec": 0.59,
+      "started_at": "2026-12-29T07:46:22.066+08:00",
+      "finished_at": "2026-12-29T07:46:22.679+08:00",
+      "duration_sec": 0.61,
       "verify_rc": 0,
-      "pid": 3069602,
+      "pid": 3103255,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.658+08:00"
+      "updated_at": "2026-12-29T07:46:22.570+08:00"
     },
     {
       "id": "w6_a5",
@@ -352,14 +352,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.137+08:00",
-      "finished_at": "2026-12-29T07:06:39.710+08:00",
-      "duration_sec": 0.57,
+      "started_at": "2026-12-29T07:46:22.066+08:00",
+      "finished_at": "2026-12-29T07:46:22.724+08:00",
+      "duration_sec": 0.66,
       "verify_rc": 0,
-      "pid": 3069589,
+      "pid": 3103270,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.630+08:00"
+      "updated_at": "2026-12-29T07:46:22.615+08:00"
     },
     {
       "id": "w6_a10",
@@ -371,14 +371,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.141+08:00",
-      "finished_at": "2026-12-29T07:06:40.050+08:00",
-      "duration_sec": 0.91,
+      "started_at": "2026-12-29T07:46:22.071+08:00",
+      "finished_at": "2026-12-29T07:46:22.967+08:00",
+      "duration_sec": 0.9,
       "verify_rc": 0,
-      "pid": 3069661,
+      "pid": 3103315,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.988+08:00"
+      "updated_at": "2026-12-29T07:46:22.933+08:00"
     },
     {
       "id": "w6_residue",
@@ -390,14 +390,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.141+08:00",
-      "finished_at": "2026-12-29T07:06:39.828+08:00",
-      "duration_sec": 0.69,
+      "started_at": "2026-12-29T07:46:22.071+08:00",
+      "finished_at": "2026-12-29T07:46:22.776+08:00",
+      "duration_sec": 0.7,
       "verify_rc": 0,
-      "pid": 3069645,
+      "pid": 3103305,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.734+08:00"
+      "updated_at": "2026-12-29T07:46:22.647+08:00"
     },
     {
       "id": "h3_gate",
@@ -406,17 +406,17 @@
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
-      "state": "failed",
-      "state_label": "已中止",
-      "color": "#dc2626",
-      "started_at": "2026-12-29T07:06:39.141+08:00",
-      "finished_at": "2026-12-29T07:45:29.298+08:00",
-      "duration_sec": 2330.16,
+      "state": "waiting_human",
+      "state_label": "等待人工检查/审批",
+      "color": "#eab308",
+      "started_at": "2026-12-29T07:46:22.071+08:00",
+      "finished_at": "2026-12-29T07:46:22.741+08:00",
+      "duration_sec": 0.67,
       "verify_rc": 0,
-      "pid": 3069619,
+      "pid": 3103291,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:39.677+08:00"
+      "updated_at": "2026-12-29T07:46:22.638+08:00"
     },
     {
       "id": "a11_w6",
@@ -433,14 +433,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-29T07:06:39.790+08:00",
-      "finished_at": "2026-12-29T07:06:40.071+08:00",
+      "started_at": "2026-12-29T07:46:22.724+08:00",
+      "finished_at": "2026-12-29T07:46:23.007+08:00",
       "duration_sec": 0.28,
       "verify_rc": 0,
-      "pid": 3069732,
+      "pid": 3103384,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-29T07:06:40.041+08:00"
+      "updated_at": "2026-12-29T07:46:22.970+08:00"
     },
     {
       "id": "x06",
@@ -452,9 +452,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -474,9 +474,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -496,9 +496,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -518,9 +518,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -540,9 +540,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -562,9 +562,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -584,9 +584,9 @@
         "h2_gate",
         "h3_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 h3_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -605,9 +605,9 @@
       "deps": [
         "x12"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 x12）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -626,9 +626,9 @@
       "deps": [
         "v02_gate"
       ],
-      "state": "blocked",
-      "state_label": "前置任务阻塞（等待 v02_gate）",
-      "color": "#f97316",
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
       "started_at": null,
       "finished_at": null,
       "duration_sec": null,
@@ -639,5 +639,5 @@
       "updated_at": null
     }
   ],
-  "updated_at": "2026-12-29T07:06:41.038+08:00"
+  "updated_at": "2026-12-29T07:46:23.881+08:00"
 }
