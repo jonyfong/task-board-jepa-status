@@ -5,9 +5,9 @@
   "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。",
   "dagu_healthy": true,
   "run": {
-    "id": "035MaTjiVxOlhdel1cfy7r",
+    "id": "035MafZDE1zPCBGPGkHN5A",
     "status_label": "running",
-    "started_at": "2026-12-28T23:16:16.799+08:00",
+    "started_at": "2026-12-28T23:24:03.317+08:00",
     "finished_at": null,
     "duration_sec": null
   },
@@ -15,8 +15,8 @@
     "not_started": 10,
     "running": 1,
     "pending_acceptance": 0,
-    "verified": 14,
-    "waiting_human": 1,
+    "verified": 15,
+    "waiting_human": 0,
     "blocked": 0,
     "failed": 0
   },
@@ -95,14 +95,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.868+08:00",
-      "finished_at": "2026-12-28T23:16:17.287+08:00",
-      "duration_sec": 0.42,
+      "started_at": "2026-12-28T23:24:03.378+08:00",
+      "finished_at": "2026-12-28T23:24:03.828+08:00",
+      "duration_sec": 0.45,
       "verify_rc": 0,
-      "pid": 2705696,
+      "pid": 2714242,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.233+08:00"
+      "updated_at": "2026-12-28T23:24:03.745+08:00"
     },
     {
       "id": "h1_gate",
@@ -114,14 +114,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.868+08:00",
-      "finished_at": "2026-12-28T23:16:17.373+08:00",
-      "duration_sec": 0.51,
+      "started_at": "2026-12-28T23:24:03.376+08:00",
+      "finished_at": "2026-12-28T23:24:03.794+08:00",
+      "duration_sec": 0.42,
       "verify_rc": 0,
-      "pid": 2705739,
+      "pid": 2714231,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.278+08:00"
+      "updated_at": "2026-12-28T23:24:03.721+08:00"
     },
     {
       "id": "x01",
@@ -133,14 +133,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.868+08:00",
-      "finished_at": "2026-12-28T23:16:17.309+08:00",
-      "duration_sec": 0.44,
+      "started_at": "2026-12-28T23:24:03.382+08:00",
+      "finished_at": "2026-12-28T23:24:03.878+08:00",
+      "duration_sec": 0.5,
       "verify_rc": 0,
-      "pid": 2705708,
+      "pid": 2714254,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.234+08:00"
+      "updated_at": "2026-12-28T23:24:03.795+08:00"
     },
     {
       "id": "x02",
@@ -152,14 +152,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.872+08:00",
-      "finished_at": "2026-12-28T23:16:17.392+08:00",
+      "started_at": "2026-12-28T23:24:03.382+08:00",
+      "finished_at": "2026-12-28T23:24:03.901+08:00",
       "duration_sec": 0.52,
       "verify_rc": 0,
-      "pid": 2705766,
+      "pid": 2714273,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.321+08:00"
+      "updated_at": "2026-12-28T23:24:03.797+08:00"
     },
     {
       "id": "x03",
@@ -173,14 +173,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:17.394+08:00",
-      "finished_at": "2026-12-28T23:16:17.674+08:00",
-      "duration_sec": 0.28,
+      "started_at": "2026-12-28T23:24:03.903+08:00",
+      "finished_at": "2026-12-28T23:24:04.213+08:00",
+      "duration_sec": 0.31,
       "verify_rc": 0,
-      "pid": 2705861,
+      "pid": 2714404,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.645+08:00"
+      "updated_at": "2026-12-28T23:24:04.180+08:00"
     },
     {
       "id": "x04",
@@ -194,14 +194,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:17.676+08:00",
-      "finished_at": "2026-12-28T23:16:17.919+08:00",
-      "duration_sec": 0.24,
+      "started_at": "2026-12-28T23:24:04.215+08:00",
+      "finished_at": "2026-12-28T23:24:04.461+08:00",
+      "duration_sec": 0.25,
       "verify_rc": 0,
-      "pid": 2705886,
+      "pid": 2714429,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.882+08:00"
+      "updated_at": "2026-12-28T23:24:04.431+08:00"
     },
     {
       "id": "x05",
@@ -215,19 +215,19 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:17.921+08:00",
-      "finished_at": "2026-12-28T23:16:18.157+08:00",
-      "duration_sec": 0.24,
+      "started_at": "2026-12-28T23:24:04.463+08:00",
+      "finished_at": "2026-12-28T23:24:04.709+08:00",
+      "duration_sec": 0.25,
       "verify_rc": 0,
-      "pid": 2705907,
+      "pid": 2714446,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:18.126+08:00"
+      "updated_at": "2026-12-28T23:24:04.662+08:00"
     },
     {
       "id": "a11_x02_x05",
-      "short_title": "A11 独立复核 X02–X05（全量复核已落盘 PASS；H2 …",
-      "title": "A11 独立复核 X02–X05（全量复核已落盘 PASS；H2 待 SEEK 审签）",
+      "short_title": "A11 独立复核 X02–X05（全量复核 PASS；X03 限定…",
+      "title": "A11 独立复核 X02–X05（全量复核 PASS；X03 限定协议 PASS，BF16 旧 FAIL 保留）",
       "kind": "exec",
       "phase": "p_w5",
       "deps": [
@@ -236,35 +236,35 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:18.160+08:00",
-      "finished_at": "2026-12-28T23:18:18.413+08:00",
-      "duration_sec": 120.25,
+      "started_at": "2026-12-28T23:24:04.711+08:00",
+      "finished_at": "2026-12-28T23:24:04.957+08:00",
+      "duration_sec": 0.25,
       "verify_rc": 0,
-      "pid": 2705924,
+      "pid": 2714467,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:18:18.365+08:00"
+      "updated_at": "2026-12-28T23:24:04.925+08:00"
     },
     {
       "id": "h2_gate",
-      "short_title": "H2 人工门：A11 全量复核 PASS，证据包就绪等 SEEK …",
-      "title": "H2 人工门：A11 全量复核 PASS，证据包就绪等 SEEK 审批（H3 未签）",
+      "short_title": "H2 人工门：SEEK 2026-12-28 23:19:54 批…",
+      "title": "H2 人工门：SEEK 2026-12-28 23:19:54 批准（限定范围；非 Dagu 内点击）",
       "kind": "exec",
       "phase": "p_w5",
       "deps": [
         "a11_x02_x05"
       ],
-      "state": "waiting_human",
-      "state_label": "等待人工检查/审批",
-      "color": "#eab308",
-      "started_at": "2026-12-28T23:18:18.415+08:00",
-      "finished_at": "2026-12-28T23:18:18.657+08:00",
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
+      "started_at": "2026-12-28T23:24:04.959+08:00",
+      "finished_at": "2026-12-28T23:24:05.195+08:00",
       "duration_sec": 0.24,
       "verify_rc": 0,
-      "pid": 2707729,
+      "pid": 2714484,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:18:18.613+08:00"
+      "updated_at": "2026-12-28T23:24:05.161+08:00"
     },
     {
       "id": "w6_d1",
@@ -276,14 +276,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.872+08:00",
-      "finished_at": "2026-12-28T23:16:17.350+08:00",
-      "duration_sec": 0.48,
+      "started_at": "2026-12-28T23:24:03.384+08:00",
+      "finished_at": "2026-12-28T23:24:03.930+08:00",
+      "duration_sec": 0.55,
       "verify_rc": 0,
-      "pid": 2705728,
+      "pid": 2714288,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.266+08:00"
+      "updated_at": "2026-12-28T23:24:03.842+08:00"
     },
     {
       "id": "w6_d2",
@@ -295,14 +295,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.872+08:00",
-      "finished_at": "2026-12-28T23:16:17.330+08:00",
-      "duration_sec": 0.46,
+      "started_at": "2026-12-28T23:24:03.386+08:00",
+      "finished_at": "2026-12-28T23:24:03.974+08:00",
+      "duration_sec": 0.59,
       "verify_rc": 0,
-      "pid": 2705720,
+      "pid": 2714303,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.254+08:00"
+      "updated_at": "2026-12-28T23:24:03.889+08:00"
     },
     {
       "id": "w6_d3",
@@ -314,14 +314,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.879+08:00",
-      "finished_at": "2026-12-28T23:16:17.429+08:00",
-      "duration_sec": 0.55,
+      "started_at": "2026-12-28T23:24:03.388+08:00",
+      "finished_at": "2026-12-28T23:24:03.992+08:00",
+      "duration_sec": 0.6,
       "verify_rc": 0,
-      "pid": 2705798,
+      "pid": 2714319,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.373+08:00"
+      "updated_at": "2026-12-28T23:24:03.916+08:00"
     },
     {
       "id": "w6_a5",
@@ -333,14 +333,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.879+08:00",
-      "finished_at": "2026-12-28T23:16:17.414+08:00",
-      "duration_sec": 0.54,
+      "started_at": "2026-12-28T23:24:03.390+08:00",
+      "finished_at": "2026-12-28T23:24:04.008+08:00",
+      "duration_sec": 0.62,
       "verify_rc": 0,
-      "pid": 2705790,
+      "pid": 2714335,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.348+08:00"
+      "updated_at": "2026-12-28T23:24:03.925+08:00"
     },
     {
       "id": "w6_a10",
@@ -352,14 +352,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.882+08:00",
-      "finished_at": "2026-12-28T23:16:17.479+08:00",
-      "duration_sec": 0.6,
+      "started_at": "2026-12-28T23:24:03.393+08:00",
+      "finished_at": "2026-12-28T23:24:04.023+08:00",
+      "duration_sec": 0.63,
       "verify_rc": 0,
-      "pid": 2705829,
+      "pid": 2714349,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.432+08:00"
+      "updated_at": "2026-12-28T23:24:03.944+08:00"
     },
     {
       "id": "w6_residue",
@@ -371,14 +371,14 @@
       "state": "verified",
       "state_label": "验证通过",
       "color": "#16a34a",
-      "started_at": "2026-12-28T23:16:16.882+08:00",
-      "finished_at": "2026-12-28T23:16:17.464+08:00",
-      "duration_sec": 0.58,
+      "started_at": "2026-12-28T23:24:03.393+08:00",
+      "finished_at": "2026-12-28T23:24:04.057+08:00",
+      "duration_sec": 0.66,
       "verify_rc": 0,
-      "pid": 2705813,
+      "pid": 2714369,
       "pid_alive": false,
       "current_step": "完成",
-      "updated_at": "2026-12-28T23:16:17.408+08:00"
+      "updated_at": "2026-12-28T23:24:03.987+08:00"
     },
     {
       "id": "a11_w6",
@@ -396,14 +396,14 @@
       "state": "running",
       "state_label": "执行中",
       "color": "#2563eb",
-      "started_at": "2026-12-28T23:16:17.481+08:00",
+      "started_at": "2026-12-28T23:24:04.023+08:00",
       "finished_at": null,
       "duration_sec": null,
       "verify_rc": null,
-      "pid": 2705869,
+      "pid": 2714419,
       "pid_alive": true,
       "current_step": "只读监视 W6_A11_REVIEW_02_and_H3_v2",
-      "updated_at": "2026-12-28T23:16:17.641+08:00"
+      "updated_at": "2026-12-28T23:24:04.201+08:00"
     },
     {
       "id": "h3_gate",
@@ -428,8 +428,8 @@
     },
     {
       "id": "x06",
-      "short_title": "X06 可靠数据与评分（A4 + A5；等 C0 派单，依赖 H2…",
-      "title": "X06 可靠数据与评分（A4 + A5；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X06 可靠数据与评分（H2 已批·限定范围；等 H3）",
+      "title": "X06 可靠数据与评分（H2 已批·限定范围；等 H3）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [
@@ -450,8 +450,8 @@
     },
     {
       "id": "x07",
-      "short_title": "X07 自动找缺口（A6 + A4；A5 独立判定；等 C0 派单…",
-      "title": "X07 自动找缺口（A6 + A4；A5 独立判定；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X07 自动找缺口（H2 已批·限定范围；等 H3）",
+      "title": "X07 自动找缺口（H2 已批·限定范围；等 H3）",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
@@ -472,8 +472,8 @@
     },
     {
       "id": "x08",
-      "short_title": "X08 两步知识提取与传递（A6 + A5；等 C0 派单，依赖 …",
-      "title": "X08 两步知识提取与传递（A6 + A5；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X08 两步知识提取与传递（H2 已批；等 H3）",
+      "title": "X08 两步知识提取与传递（H2 已批；等 H3）",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
@@ -494,8 +494,8 @@
     },
     {
       "id": "x09",
-      "short_title": "X09 针对性课程（A4 + A7 + A3；等 C0 派单，依赖…",
-      "title": "X09 针对性课程（A4 + A7 + A3；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X09 针对性课程（H2 已批；等 H3）",
+      "title": "X09 针对性课程（H2 已批；等 H3）",
       "kind": "exec",
       "phase": "p_w9",
       "deps": [
@@ -516,8 +516,8 @@
     },
     {
       "id": "x10",
-      "short_title": "X10 核心 JEPA 预测实验（A7 + A2 + A3；A5 …",
-      "title": "X10 核心 JEPA 预测实验（A7 + A2 + A3；A5 评测；A11 审计；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X10 核心 JEPA 预测实验（H2 已批；等 H3）",
+      "title": "X10 核心 JEPA 预测实验（H2 已批；等 H3）",
       "kind": "exec",
       "phase": "p_w10",
       "deps": [
@@ -538,8 +538,8 @@
     },
     {
       "id": "x11",
-      "short_title": "X11 写回因果性（A6 + A7；A5/A11；等 C0 派单，…",
-      "title": "X11 写回因果性（A6 + A7；A5/A11；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X11 写回因果性（H2 已批；等 H3）",
+      "title": "X11 写回因果性（H2 已批；等 H3）",
       "kind": "exec",
       "phase": "p_w11",
       "deps": [
@@ -560,8 +560,8 @@
     },
     {
       "id": "x12",
-      "short_title": "X12 表征健康、继续学习、V0.1 汇总（A7 + A3 + A…",
-      "title": "X12 表征健康、继续学习、V0.1 汇总（A7 + A3 + A11；等 C0 派单，依赖 H2 + H3）— 门后只读监视",
+      "short_title": "X12 表征健康与 V0.1 汇总（H2 已批；等 H3）",
+      "title": "X12 表征健康与 V0.1 汇总（H2 已批；等 H3）",
       "kind": "exec",
       "phase": "p_w12",
       "deps": [
@@ -623,5 +623,5 @@
       "updated_at": null
     }
   ],
-  "updated_at": "2026-12-28T23:18:18.613+08:00"
+  "updated_at": "2026-12-28T23:24:05.161+08:00"
 }
