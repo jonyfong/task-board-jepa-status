@@ -2,7 +2,7 @@
   "schema": "taskboard-github-sync/project/v1",
   "slug": "growing-jepa-v21-r2",
   "title": "Growing JEPA V21-R2（Prime 多智能体研发）",
-  "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。",
+  "goal": "在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。 读法：看板绿色节点含筹备、签核与只读监控，不等同于科研实验通过；各节点分别标注工程与科研状态。",
   "dagu_healthy": true,
   "run": {
     "id": "035MafZDE1zPCBGPGkHN5A",
@@ -125,8 +125,8 @@
     },
     {
       "id": "x01",
-      "short_title": "X01 真实基座（A1 执行；A11 独立审计，已完成）",
-      "title": "X01 真实基座（A1 执行；A11 独立审计，已完成）",
+      "short_title": "X01 真实基座（工程 VALID；科研 NOT_TESTED；已…",
+      "title": "X01 真实基座（工程 VALID；科研 NOT_TESTED；已完成）",
       "kind": "exec",
       "phase": "p_w1",
       "deps": [],
@@ -144,8 +144,8 @@
     },
     {
       "id": "x02",
-      "short_title": "X02 空模块接入（A2；A11 后续审计）— 只读监视中",
-      "title": "X02 空模块接入（A2；A11 后续审计）— 只读监视中",
+      "short_title": "X02 空模块接入（工程 VALID；科研 NOT_TESTED；…",
+      "title": "X02 空模块接入（工程 VALID；科研 NOT_TESTED；已完成）",
       "kind": "exec",
       "phase": "p_w2",
       "deps": [],
@@ -163,8 +163,8 @@
     },
     {
       "id": "x03",
-      "short_title": "X03 因果性与缓存（限定协议 PASS：FP32 12/12；首…",
-      "title": "X03 因果性与缓存（限定协议 PASS：FP32 12/12；首轮 BF16 18/20 FAIL 冻结保留；BF16 仅诊断）",
+      "short_title": "X03 因果性与缓存（工程限定协议 PASS：FP32 12/12…",
+      "title": "X03 因果性与缓存（工程限定协议 PASS：FP32 12/12；科研 NOT_TESTED；首轮 BF16 18/20 FAIL 冻结保留）",
       "kind": "exec",
       "phase": "p_w3",
       "deps": [
@@ -185,7 +185,7 @@
     {
       "id": "x04",
       "short_title": "X04 梯度与更新（工程 PASS 29/29；科研 NOT_TE…",
-      "title": "X04 梯度与更新（工程 PASS 29/29；科研 NOT_TESTED；待 A11 全量复核）",
+      "title": "X04 梯度与更新（工程 PASS 29/29；科研 NOT_TESTED；A11 全量复核 PASS）",
       "kind": "exec",
       "phase": "p_w4",
       "deps": [
@@ -206,7 +206,7 @@
     {
       "id": "x05",
       "short_title": "X05 断点恢复与无损拆除（工程 PASS 23/23；科研 NO…",
-      "title": "X05 断点恢复与无损拆除（工程 PASS 23/23；科研 NOT_TESTED；待 A11 全量复核）",
+      "title": "X05 断点恢复与无损拆除（工程 PASS 23/23；科研 NOT_TESTED；A11 全量复核 PASS）",
       "kind": "exec",
       "phase": "p_w5",
       "deps": [
@@ -268,8 +268,8 @@
     },
     {
       "id": "w6_d1",
-      "short_title": "W6-D1 算子基础知识与约束数据（A4；等 r2 落盘）— 只读…",
-      "title": "W6-D1 算子基础知识与约束数据（A4；等 r2 落盘）— 只读监视中",
+      "short_title": "W6-D1 算子基础知识与约束数据：准备材料已交付（A4；r2）",
+      "title": "W6-D1 算子基础知识与约束数据：准备材料已交付（A4；r2）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -287,8 +287,8 @@
     },
     {
       "id": "w6_d2",
-      "short_title": "W6-D2 算子历史优化数据提取（A4；等 rev03 落盘）— …",
-      "title": "W6-D2 算子历史优化数据提取（A4；等 rev03 落盘）— 只读监视中",
+      "short_title": "W6-D2 算子历史优化数据提取：准备材料已交付（A4；rev03）",
+      "title": "W6-D2 算子历史优化数据提取：准备材料已交付（A4；rev03）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -306,8 +306,8 @@
     },
     {
       "id": "w6_d3",
-      "short_title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计（A4；r3）— …",
-      "title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计（A4；r3）— 只读监视中",
+      "short_title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计：准备材料已交付（…",
+      "title": "W6-D3 算子域数据结构/谱系/分组/泄漏审计：准备材料已交付（A4；r3）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -325,8 +325,8 @@
     },
     {
       "id": "w6_a5",
-      "short_title": "W6-A5 评测与盲测方案（A5；等 r2 落盘）— 只读监视中",
-      "title": "W6-A5 评测与盲测方案（A5；等 r2 落盘）— 只读监视中",
+      "short_title": "W6-A5 评测与盲测方案：材料已交付（A5；r2）",
+      "title": "W6-A5 评测与盲测方案：材料已交付（A5；r2）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -344,8 +344,8 @@
     },
     {
       "id": "w6_a10",
-      "short_title": "W6-A10 最小实验（A10；等 W6-A10_02.json …",
-      "title": "W6-A10 最小实验（A10；等 W6-A10_02.json 出现）— 只读监视中",
+      "short_title": "W6-A10 最小实验：材料已交付（A10；02）",
+      "title": "W6-A10 最小实验：材料已交付（A10；02）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -363,8 +363,8 @@
     },
     {
       "id": "w6_residue",
-      "short_title": "W6 残留清理（等 W6_RESIDUE_CLEANUP_01.j…",
-      "title": "W6 残留清理（等 W6_RESIDUE_CLEANUP_01.json 出现）— 只读监视中",
+      "short_title": "W6 残留清理：已交付",
+      "title": "W6 残留清理：已交付",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -382,8 +382,8 @@
     },
     {
       "id": "a11_w6",
-      "short_title": "A11 重新审计 W6（等 W6-A11_REVIEW_02.js…",
-      "title": "A11 重新审计 W6（等 W6-A11_REVIEW_02.json 与 reports/H3_OPERATOR_REVIEW_v2.md 出现）— 只读监视中",
+      "short_title": "A11 重新审计 W6：复审已落盘 final_verdict=F…",
+      "title": "A11 重新审计 W6：复审已落盘 final_verdict=FAIL（1 项阻塞待修），H3 未就绪",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [
@@ -407,8 +407,8 @@
     },
     {
       "id": "h3_gate",
-      "short_title": "H3 人工门：批准后才可放行正式数据（仅 SEEK 可批）",
-      "title": "H3 人工门：批准后才可放行正式数据（仅 SEEK 可批）",
+      "short_title": "H3 人工门：未签；A11 复审 FAIL 未就绪，待 SEEK …",
+      "title": "H3 人工门：未签；A11 复审 FAIL 未就绪，待 SEEK 决定（仅 SEEK 可批）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [
@@ -428,8 +428,8 @@
     },
     {
       "id": "x06",
-      "short_title": "X06 可靠数据与评分（H2 已批·限定范围；等 H3）",
-      "title": "X06 可靠数据与评分（H2 已批·限定范围；等 H3）",
+      "short_title": "X06 可靠数据与评分（未跑；等 H3 与 C0 派单）",
+      "title": "X06 可靠数据与评分（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [
@@ -450,8 +450,8 @@
     },
     {
       "id": "x07",
-      "short_title": "X07 自动找缺口（H2 已批·限定范围；等 H3）",
-      "title": "X07 自动找缺口（H2 已批·限定范围；等 H3）",
+      "short_title": "X07 自动找缺口（未跑；等 H3 与 C0 派单）",
+      "title": "X07 自动找缺口（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
@@ -472,8 +472,8 @@
     },
     {
       "id": "x08",
-      "short_title": "X08 两步知识提取与传递（H2 已批；等 H3）",
-      "title": "X08 两步知识提取与传递（H2 已批；等 H3）",
+      "short_title": "X08 两步知识提取与传递（未跑；等 H3 与 C0 派单）",
+      "title": "X08 两步知识提取与传递（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
@@ -494,8 +494,8 @@
     },
     {
       "id": "x09",
-      "short_title": "X09 针对性课程（H2 已批；等 H3）",
-      "title": "X09 针对性课程（H2 已批；等 H3）",
+      "short_title": "X09 针对性课程（未跑；等 H3 与 C0 派单）",
+      "title": "X09 针对性课程（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w9",
       "deps": [
@@ -516,8 +516,8 @@
     },
     {
       "id": "x10",
-      "short_title": "X10 核心 JEPA 预测实验（H2 已批；等 H3）",
-      "title": "X10 核心 JEPA 预测实验（H2 已批；等 H3）",
+      "short_title": "X10 核心 JEPA 预测实验（未跑；等 H3 与 C0 派单）",
+      "title": "X10 核心 JEPA 预测实验（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w10",
       "deps": [
@@ -538,8 +538,8 @@
     },
     {
       "id": "x11",
-      "short_title": "X11 写回因果性（H2 已批；等 H3）",
-      "title": "X11 写回因果性（H2 已批；等 H3）",
+      "short_title": "X11 写回因果性（未跑；等 H3 与 C0 派单）",
+      "title": "X11 写回因果性（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w11",
       "deps": [
@@ -560,8 +560,8 @@
     },
     {
       "id": "x12",
-      "short_title": "X12 表征健康与 V0.1 汇总（H2 已批；等 H3）",
-      "title": "X12 表征健康与 V0.1 汇总（H2 已批；等 H3）",
+      "short_title": "X12 表征健康与 V0.1 汇总（未跑；等 H3 与 C0 派单）",
+      "title": "X12 表征健康与 V0.1 汇总（未跑；等 H3 与 C0 派单）",
       "kind": "exec",
       "phase": "p_w12",
       "deps": [
