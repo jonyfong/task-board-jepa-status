@@ -12,11 +12,11 @@
     "duration_sec": null
   },
   "counts": {
-    "not_started": 11,
-    "running": 2,
+    "not_started": 10,
+    "running": 1,
     "pending_acceptance": 0,
-    "verified": 13,
-    "waiting_human": 0,
+    "verified": 14,
+    "waiting_human": 1,
     "blocked": 0,
     "failed": 0
   },
@@ -233,17 +233,17 @@
       "deps": [
         "x05"
       ],
-      "state": "running",
-      "state_label": "执行中",
-      "color": "#2563eb",
+      "state": "verified",
+      "state_label": "验证通过",
+      "color": "#16a34a",
       "started_at": "2026-12-28T23:16:18.160+08:00",
-      "finished_at": null,
-      "duration_sec": null,
-      "verify_rc": null,
+      "finished_at": "2026-12-28T23:18:18.413+08:00",
+      "duration_sec": 120.25,
+      "verify_rc": 0,
       "pid": 2705924,
-      "pid_alive": true,
-      "current_step": "只读监视 W2W5_A11_REVIEW_01",
-      "updated_at": "2026-12-28T23:16:18.315+08:00"
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-28T23:18:18.365+08:00"
     },
     {
       "id": "h2_gate",
@@ -254,17 +254,17 @@
       "deps": [
         "a11_x02_x05"
       ],
-      "state": "not_started",
-      "state_label": "未开始",
-      "color": "#8b93a1",
-      "started_at": null,
-      "finished_at": null,
-      "duration_sec": null,
-      "verify_rc": null,
-      "pid": null,
+      "state": "waiting_human",
+      "state_label": "等待人工检查/审批",
+      "color": "#eab308",
+      "started_at": "2026-12-28T23:18:18.415+08:00",
+      "finished_at": "2026-12-28T23:18:18.657+08:00",
+      "duration_sec": 0.24,
+      "verify_rc": 0,
+      "pid": 2707729,
       "pid_alive": false,
-      "current_step": "",
-      "updated_at": null
+      "current_step": "完成",
+      "updated_at": "2026-12-28T23:18:18.613+08:00"
     },
     {
       "id": "w6_d1",
@@ -623,5 +623,5 @@
       "updated_at": null
     }
   ],
-  "updated_at": "2026-12-28T23:16:18.315+08:00"
+  "updated_at": "2026-12-28T23:18:18.613+08:00"
 }
