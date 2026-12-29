@@ -12,7 +12,7 @@
     "duration_sec": 2.71
   },
   "counts": {
-    "not_started": 8,
+    "not_started": 9,
     "running": 0,
     "pending_acceptance": 0,
     "verified": 24,
@@ -20,7 +20,7 @@
     "blocked": 0,
     "failed": 0
   },
-  "node_count": 33,
+  "node_count": 34,
   "phase_count": 15,
   "phases": [
     {
@@ -562,8 +562,8 @@
     },
     {
       "id": "x07_auth_gate",
-      "short_title": "X07 正式评测授权门（仅 SEEK）：待批准，未启动",
-      "title": "X07 正式评测授权门（仅 SEEK）：待批准，未启动",
+      "short_title": "X07 正式评测授权：SEEK 2026-12-29 22:08:…",
+      "title": "X07 正式评测授权：SEEK 2026-12-29 22:08:33 已批准（ChatGPT 卡片；RTX3060 上限 600s）",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
@@ -583,14 +583,35 @@
     },
     {
       "id": "x07",
-      "short_title": "X07 正式评测（真模型 + H3 放行题集 + 独立盲测）：未开…",
-      "title": "X07 正式评测（真模型 + H3 放行题集 + 独立盲测）：未开始，待 SEEK 明确授权（工程骨架见 x07_eng）",
+      "short_title": "X07 首轮正式评测：负结果（工程有效；科学未显示缺口发现能力）—…",
+      "title": "X07 首轮正式评测：负结果（工程有效；科学未显示缺口发现能力）— 已登记，不标成功、不放行 X08–X12",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
         "h2_gate",
         "h3_gate",
         "x07_auth_gate"
+      ],
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
+      "id": "x07_rerun_gate",
+      "short_title": "真实复验/修订复跑：需另批（剩余 480.745s 未授权）",
+      "title": "真实复验/修订复跑：需另批（剩余 480.745s 未授权）",
+      "kind": "exec",
+      "phase": "p_w7",
+      "deps": [
+        "x07"
       ],
       "state": "not_started",
       "state_label": "未开始",
