@@ -477,8 +477,8 @@
     },
     {
       "id": "h3_gate",
-      "short_title": "H3 人工门：正式 H3 未签（pending）；有限 H3 授权…",
-      "title": "H3 人工门：正式 H3 未签（pending）；有限 H3 授权 01 已登记（首轮工程验证）；待真人：HR-7 正式签核／G1–G4 授权／N3 密钥托管／reserve 17 取舍",
+      "short_title": "H3 人工门：SEEK 2026-12-29 20:50:27 批…",
+      "title": "H3 人工门：SEEK 2026-12-29 20:50:27 批准精简 H3（ChatGPT Dot 卡片）；reviews/H3.json approved",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [],
@@ -496,8 +496,8 @@
     },
     {
       "id": "x06",
-      "short_title": "X06 首轮工程验证：准备/封存已就绪（A11 首轮审计 PASS…",
-      "title": "X06 首轮工程验证：准备/封存已就绪（A11 首轮审计 PASS；有限 H3 授权 01 已登记，正式 H3 未签；正式训练/放行未批准）",
+      "short_title": "X06 题目隔离与评分器校准：H3 已批准；A11 PASS；52…",
+      "title": "X06 题目隔离与评分器校准：H3 已批准；A11 PASS；52 题独立 AI 盲核 52/52（0 错 0 歧义，2 排除保留）；回归 414/414",
       "kind": "exec",
       "phase": "p_w6",
       "deps": [
@@ -541,8 +541,8 @@
     },
     {
       "id": "x07",
-      "short_title": "X07 自动找缺口（未跑；等正式 H3 与 C0 派单）",
-      "title": "X07 自动找缺口（未跑；等正式 H3 与 C0 派单）",
+      "short_title": "X07 自动找缺口：H3 已批准；仅 CPU 合成夹具工程骨架已建…",
+      "title": "X07 自动找缺口：H3 已批准；仅 CPU 合成夹具工程骨架已建（runs/W7_X07_ENG_01，非科研证据）；正式 X07 待新授权",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
