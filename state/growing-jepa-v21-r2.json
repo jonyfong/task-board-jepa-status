@@ -6,19 +6,19 @@
   "dagu_healthy": true,
   "run": {
     "id": "035MsEosl0TsHjxHUOVU45",
-    "status_label": "running",
+    "status_label": "waiting",
     "started_at": "2026-12-29T11:19:56.554+08:00",
-    "finished_at": null,
-    "duration_sec": null
+    "finished_at": "2026-12-29T21:13:04.595+08:00",
+    "duration_sec": 35588.04
   },
   "counts": {
     "not_started": 8,
-    "running": 1,
+    "running": 0,
     "pending_acceptance": 0,
     "verified": 21,
     "waiting_human": 1,
     "blocked": 0,
-    "failed": 0
+    "failed": 1
   },
   "node_count": 31,
   "phase_count": 15,
@@ -503,17 +503,17 @@
       "deps": [
         "h2_gate"
       ],
-      "state": "running",
-      "state_label": "执行中",
-      "color": "#2563eb",
+      "state": "failed",
+      "state_label": "执行失败",
+      "color": "#dc2626",
       "started_at": "2026-12-29T11:19:58.945+08:00",
-      "finished_at": null,
-      "duration_sec": null,
+      "finished_at": "2026-12-29T21:13:04.591+08:00",
+      "duration_sec": 35585.65,
       "verify_rc": null,
       "pid": 3282725,
-      "pid_alive": true,
-      "current_step": "首轮工程验证·准备/封存就绪·train 124/dev 10/reserve 17·泄漏 PASS·确认封存 54 未放行·A11 PASS",
-      "updated_at": "2026-12-29T21:09:04.553+08:00"
+      "pid_alive": false,
+      "current_step": "失败",
+      "updated_at": "2026-12-29T21:13:04.572+08:00"
     },
     {
       "id": "a11_w6",
@@ -714,5 +714,5 @@
       "updated_at": null
     }
   ],
-  "updated_at": "2026-12-29T21:09:04.553+08:00"
+  "updated_at": "2026-12-29T21:13:04.572+08:00"
 }
