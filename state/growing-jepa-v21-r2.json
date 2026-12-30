@@ -21,7 +21,7 @@
     "failed": 0
   },
   "node_count": 37,
-  "phase_count": 15,
+  "phase_count": 16,
   "phases": [
     {
       "id": "p_w0",
@@ -82,6 +82,10 @@
     {
       "id": "p_v03",
       "title": "V0.3–V1.0 · 横向精修与稳定版本（仅阶段 + 人工门，未展开）"
+    },
+    {
+      "id": "m230_migration",
+      "title": "230M 基座迁移（独立分支）"
     }
   ],
   "nodes": [
