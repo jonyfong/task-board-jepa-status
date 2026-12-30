@@ -12,7 +12,7 @@
     "duration_sec": 2.99
   },
   "counts": {
-    "not_started": 7,
+    "not_started": 8,
     "running": 0,
     "pending_acceptance": 0,
     "verified": 28,
@@ -20,7 +20,7 @@
     "blocked": 0,
     "failed": 0
   },
-  "node_count": 36,
+  "node_count": 37,
   "phase_count": 15,
   "phases": [
     {
@@ -583,8 +583,8 @@
     },
     {
       "id": "x07",
-      "short_title": "X07 首轮正式评测：负结果（工程有效）；复验 W7_X07_FO…",
-      "title": "X07 首轮正式评测：负结果（工程有效）；复验 W7_X07_FORMAL_03：UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED — 已登记，不标成功",
+      "short_title": "X07 首轮正式评测 + 复验 W7_X07_FORMAL_03：…",
+      "title": "X07 首轮正式评测 + 复验 W7_X07_FORMAL_03：负结果（工程 PASS / 科学未通过·不可判 UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED）— 已登记，不标成功",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
@@ -606,8 +606,8 @@
     },
     {
       "id": "x07_reverify_20261230",
-      "short_title": "X07 复验（W7_X07_FORMAL_03）：UNDECIDA…",
-      "title": "X07 复验（W7_X07_FORMAL_03）：UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED（首臂 12/12 INVALID 早停）— 科学未成功/不可判；工程 PASS；不重试、不改阈值、不放行 X08–X12｜已按拾一 11:00 决定登记为「已执行负结果」（非科学通过）：X07_FAIL_AS_EXECUTED_NEGATIVE_REG_01",
+      "short_title": "X07 复验（W7_X07_FORMAL_03）：工程 PASS …",
+      "title": "X07 复验（W7_X07_FORMAL_03）：工程 PASS / 科学未通过（UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED，首臂 12/12 INVALID 早停）— 不重试、不改阈值、不放行 X08–X12｜已按拾一 11:00 决定登记为「已执行负结果」（非科学通过）：X07_FAIL_AS_EXECUTED_NEGATIVE_REG_01",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
@@ -647,9 +647,28 @@
       "updated_at": "2026-12-30T10:55:31.985+08:00"
     },
     {
+      "id": "x08_standalone_watch_20261230",
+      "short_title": "X08-standalone 只读看板监视：等待 A 段冻结件 F…",
+      "title": "X08-standalone 只读看板监视：等待 A 段冻结件 FREEZE_HANDOFF.md/HASHES.sha256（仅展示运行状态，非科研验证/非独立预检 PASS；原 X08 未变）",
+      "kind": "exec",
+      "phase": "p_w8",
+      "deps": [],
+      "state": "not_started",
+      "state_label": "未开始",
+      "color": "#8b93a1",
+      "started_at": null,
+      "finished_at": null,
+      "duration_sec": null,
+      "verify_rc": null,
+      "pid": null,
+      "pid_alive": false,
+      "current_step": "",
+      "updated_at": null
+    },
+    {
       "id": "x08_auth_gate",
       "short_title": "X08 正式评测授权门（waiting_human/仅 SEEK）…",
-      "title": "X08 正式评测授权门（waiting_human/仅 SEEK）：未批准；本轮核查=原契约硬依赖 X07 未满足（唯一根阻断）+ 无 X08 明文 GPU cap/冻结真实独立题簇/真实 tokenizer 接入/独立预检；未跑 GPU",
+      "title": "X08 正式评测授权门（waiting_human/仅 SEEK）：原 X08 仍未批准（硬依赖 X07 未满足）；拾一 11:31 仅批准版本化独立支线 X08-standalone（200s 从原 10h 总预算内分配、不增 36000s cap）— 不代批原 X08、不放行 X09–X12",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
@@ -669,8 +688,8 @@
     },
     {
       "id": "x08",
-      "short_title": "X08 两步知识调用前测：原契约硬依赖 X07（requires_…",
-      "title": "X08 两步知识调用前测：原契约硬依赖 X07（requires_all X07 / B07-08 硬前置·已有可复现缺口）→ 正式评测受阻；另缺明文 GPU cap、冻结真实独立题簇、真实 tokenizer 接入（R88）、X08 独立预检；未跑 GPU；仅 CPU 预检与最小预算申请待审",
+      "short_title": "X08 两步知识调用前测（原契约）：硬依赖 X07（require…",
+      "title": "X08 两步知识调用前测（原契约）：硬依赖 X07（requires_all X07 / B07-08 硬前置·已有可复现缺口）未满足 → 原 X08 正式评测仍受阻、未获 SEEK 批准、未跑 GPU；另获批的独立支线 X08-standalone 见 x08_standalone_branch_20261230（200s 为原 10h 总预算内分配、不增总 cap；不使原 X08 通过）",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
