@@ -1,6 +1,6 @@
 {
   "schema": "taskboard-github-sync/index/v1",
-  "generated_at": "2026-12-30T11:55:42+08:00",
+  "generated_at": "2026-12-30T11:57:50+08:00",
   "source": "task-board readonly metadata (sanitized)",
   "projects": [
     {
@@ -25,9 +25,9 @@
       },
       "node_count": 37,
       "phase_count": 15,
-      "updated_at": "2026-12-30T11:55:10.825+08:00",
+      "updated_at": "2026-12-30T11:57:23.294+08:00",
       "snapshot_file": "state/growing-jepa-v21-r2.json",
-      "snapshot_hash": "61923244f1ca9330bf4c60fdfd326e9350073e6175731dd5caa0be8af9572c12"
+      "snapshot_hash": "78e097b3586e9a2f0476042f41598748e2fb223d8329972c96bdd8dd177249c5"
     }
   ],
   "totals": {
