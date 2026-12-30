@@ -648,8 +648,8 @@
     },
     {
       "id": "x08_auth_gate",
-      "short_title": "X08 正式评测授权门（仅 SEEK）：未批准，正式 X08 未开始",
-      "title": "X08 正式评测授权门（仅 SEEK）：未批准，正式 X08 未开始",
+      "short_title": "X08 正式评测授权门（waiting_human/仅 SEEK）…",
+      "title": "X08 正式评测授权门（waiting_human/仅 SEEK）：未批准；本轮核查=原契约硬依赖 X07 未满足（唯一根阻断）+ 无 X08 明文 GPU cap/冻结真实独立题簇/真实 tokenizer 接入/独立预检；未跑 GPU",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
@@ -669,8 +669,8 @@
     },
     {
       "id": "x08",
-      "short_title": "X08 两步知识调用前测：CPU 六条件工程 R86–R90 与 …",
-      "title": "X08 两步知识调用前测：CPU 六条件工程 R86–R90 与 R91–R93 独立复核 PASS（仅工程）；正式评测未开始（待 SEEK 授权）",
+      "short_title": "X08 两步知识调用前测：原契约硬依赖 X07（requires_…",
+      "title": "X08 两步知识调用前测：原契约硬依赖 X07（requires_all X07 / B07-08 硬前置·已有可复现缺口）→ 正式评测受阻；另缺明文 GPU cap、冻结真实独立题簇、真实 tokenizer 接入（R88）、X08 独立预检；未跑 GPU；仅 CPU 预检与最小预算申请待审",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [
