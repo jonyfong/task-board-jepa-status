@@ -607,7 +607,7 @@
     {
       "id": "x07_reverify_20261230",
       "short_title": "X07 复验（W7_X07_FORMAL_03）：UNDECIDA…",
-      "title": "X07 复验（W7_X07_FORMAL_03）：UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED（首臂 12/12 INVALID 早停）— 科学未成功/不可判；工程 PASS；不重试、不改阈值、不放行 X08–X12",
+      "title": "X07 复验（W7_X07_FORMAL_03）：UNDECIDABLE_FORMAT_FAILURE_FAST_STOPPED（首臂 12/12 INVALID 早停）— 科学未成功/不可判；工程 PASS；不重试、不改阈值、不放行 X08–X12｜已按拾一 11:00 决定登记为「已执行负结果」（非科学通过）：X07_FAIL_AS_EXECUTED_NEGATIVE_REG_01",
       "kind": "exec",
       "phase": "p_w7",
       "deps": [
