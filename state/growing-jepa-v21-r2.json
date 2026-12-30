@@ -6,19 +6,19 @@
   "dagu_healthy": true,
   "run": {
     "id": "035NSRN1hCf2a9UvrTIbrB",
-    "status_label": "running",
+    "status_label": "waiting",
     "started_at": "2026-12-30T11:55:07.622+08:00",
-    "finished_at": null,
-    "duration_sec": null
+    "finished_at": "2026-12-30T12:00:53.383+08:00",
+    "duration_sec": 345.76
   },
   "counts": {
     "not_started": 7,
-    "running": 1,
+    "running": 0,
     "pending_acceptance": 0,
     "verified": 28,
     "waiting_human": 1,
     "blocked": 0,
-    "failed": 0
+    "failed": 1
   },
   "node_count": 37,
   "phase_count": 15,
@@ -653,17 +653,17 @@
       "kind": "exec",
       "phase": "p_w8",
       "deps": [],
-      "state": "running",
-      "state_label": "执行中",
-      "color": "#2563eb",
+      "state": "failed",
+      "state_label": "执行失败",
+      "color": "#dc2626",
       "started_at": "2026-12-30T11:55:07.712+08:00",
-      "finished_at": null,
-      "duration_sec": null,
-      "verify_rc": null,
+      "finished_at": "2026-12-30T12:00:53.376+08:00",
+      "duration_sec": 345.66,
+      "verify_rc": 3,
       "pid": 472446,
-      "pid_alive": true,
-      "current_step": "只读监视 X08-standalone_A_freeze_handoff",
-      "updated_at": "2026-12-30T11:59:53.303+08:00"
+      "pid_alive": false,
+      "current_step": "完成",
+      "updated_at": "2026-12-30T12:00:53.360+08:00"
     },
     {
       "id": "x08_auth_gate",
@@ -837,5 +837,5 @@
       "updated_at": null
     }
   ],
-  "updated_at": "2026-12-30T11:59:53.303+08:00"
+  "updated_at": "2026-12-30T12:00:53.360+08:00"
 }

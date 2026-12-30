@@ -1,6 +1,6 @@
 # 任务看板实时快照
 
-- 更新时间：2026-12-30T11:59:57+08:00
+- 更新时间：2026-12-30T12:01:04+08:00
 - 数据来源：本机 task-board 只读接口（仅看板状态元数据；不含日志、命令、文件内容、环境变量、研究数据）
 - 项目数：1
 - 状态自检：通过（无敏感字样、无本机绝对路径）
@@ -9,7 +9,7 @@
 
 | 项目 | 标题 | 最近运行 | 开始时间 | 节点数 | 未开始 | 执行中 | 待验收 | 验证通过 | 等待人工检查 | 前置任务阻塞 | 执行失败 |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [growing-jepa-v21-r2](state/growing-jepa-v21-r2.json) | Growing JEPA V21-R2（Prime 多智能体研发） | running | 2026-12-30T11:55:07.622+08:00 | 37 | 7 | 1 | 0 | 28 | 1 | 0 | 0 |
+| [growing-jepa-v21-r2](state/growing-jepa-v21-r2.json) | Growing JEPA V21-R2（Prime 多智能体研发） | waiting | 2026-12-30T11:55:07.622+08:00 | 37 | 7 | 0 | 0 | 28 | 1 | 0 | 1 |
 
 ## 状态颜色图例
 
@@ -28,9 +28,9 @@
 ## growing-jepa-v21-r2 · Growing JEPA V21-R2（Prime 多智能体研发）
 
 - 目标：在有限预算内取得真实证据——隐空间预测、知识写回和持续学习能否带来相对强基线的、可重复的能力净提升；首轮纵向打通 X01–X12 交付 V0.1，真实负结果一律保留。 读法：看板绿色节点含筹备、签核与只读监控，不等同于科研实验通过；各节点分别标注工程与科研状态。
-- 最近运行：`035NSRN1hCf2a9UvrTIbrB` · 状态 `running` · 开始 2026-12-30T11:55:07.622+08:00 · 结束 — · 耗时 运行中
+- 最近运行：`035NSRN1hCf2a9UvrTIbrB` · 状态 `waiting` · 开始 2026-12-30T11:55:07.622+08:00 · 结束 2026-12-30T12:00:53.383+08:00 · 耗时 345.76 s
 - 节点数：37（阶段 15）
-- 颜色计数：未开始 7 · 执行中 1 · 待验收 0 · 验证通过 28 · 等待人工检查 1 · 前置任务阻塞 0 · 执行失败 0
+- 颜色计数：未开始 7 · 执行中 0 · 待验收 0 · 验证通过 28 · 等待人工检查 1 · 前置任务阻塞 0 · 执行失败 1
 - 数据文件：[state/growing-jepa-v21-r2.json](state/growing-jepa-v21-r2.json)
 
 ### 流程图
@@ -167,7 +167,7 @@ flowchart LR
   class nd_x07 st_verified
   class nd_x07_reverify_20261230 st_verified
   class nd_x07_rerun_gate st_verified
-  class nd_x08_standalone_watch_20261230 st_running
+  class nd_x08_standalone_watch_20261230 st_failed
   class nd_x08_auth_gate st_waiting_human
   class nd_x08 st_not_started
   class nd_x09 st_not_started
@@ -252,7 +252,7 @@ flowchart LR
 
 | 节点 | 短标题 | 类型 | 状态 | 依赖 | 耗时(s) | verify_rc | 运行信息 | 更新时间 |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| `x08_standalone_watch_20261230` | X08-standalone 只读看板监视：等待 A 段冻结件 F… | exec | 执行中 | — | 运行中 | — | pid 472446（存活） · 只读监视 X08-standalone_A_freeze_handoff | 2026-12-30T11:59:53.303+08:00 |
+| `x08_standalone_watch_20261230` | X08-standalone 只读看板监视：等待 A 段冻结件 F… | exec | 执行失败 | — | 345.66 | 3 | pid 472446（已退出） · 完成 | 2026-12-30T12:00:53.360+08:00 |
 | `x08_auth_gate` | X08 正式评测授权门（waiting_human/仅 SEEK）… | exec | 等待人工检查/审批 | `h3_gate` | 0.44 | 0 | pid 472707（已退出） · 完成 | 2026-12-30T11:55:09.194+08:00 |
 | `x08` | X08 两步知识调用前测（原契约）：硬依赖 X07（require… | exec | 未开始 | `h3_gate`, `x07`, `x08_auth_gate` | — | — | — | — |
 
