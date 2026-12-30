@@ -648,8 +648,8 @@
     },
     {
       "id": "x08_standalone_watch_20261230",
-      "short_title": "X08-standalone 只读看板监视：等待 A 段冻结件 F…",
-      "title": "X08-standalone 只读看板监视：等待 A 段冻结件 FREEZE_HANDOFF.md/HASHES.sha256（仅展示运行状态，非科研验证/非独立预检 PASS；原 X08 未变）",
+      "short_title": "X08-standalone 只读看板监视（修正竞态）：等 FRE…",
+      "title": "X08-standalone 只读看板监视（修正竞态）：等 FREEZE_HANDOFF.md+HASHES.sha256 同时就绪并只读核对哈希 → A 段冻结已交付（HASHES 19/19 一致）· 独立预检中（A11 预检待出）；非科研 PASS、非原 X08；旧监视竞态 failed 历史保留",
       "kind": "exec",
       "phase": "p_w8",
       "deps": [],
